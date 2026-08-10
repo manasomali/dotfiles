@@ -14,7 +14,8 @@
 - [pavucontrol](https://archlinux.org/packages/extra/x86_64/pavucontrol/)
 - [uv](https://docs.astral.sh/uv/)
 - [fasd](https://github.com/clvv/fasd)
-
+- bemenu-wayland
+- greedt
 
 ## Others Setup
 
