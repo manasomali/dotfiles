@@ -112,8 +112,6 @@ export ARCHFLAGS="-arch $(uname -m)"
 alias zshconfig="nvim ~/.zshrc"
 alias swayconfig="nvim ~/.config/sway/config"
 alias ohmyzsh="nvim ~/.oh-my-zsh"
-alias codium="codium --ozone-platform=wayland"
-alias vscodium="codium --ozone-platform=wayland"
 alias vi="nvim"
 alias vim="nvim"
 alias netconfig="nmtui"
@@ -189,3 +187,5 @@ eval "$(pyenv init - zsh)"
 eval "$(pyenv virtualenv-init -)"
 
 cbonsai -p
+
+[[ -f ~/.zsh_secrets ]] && source ~/.zsh_secrets
